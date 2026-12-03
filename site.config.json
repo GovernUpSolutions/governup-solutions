@@ -51,9 +51,14 @@
       "offerings": [
         "Development and transportation reporting",
         "Local business and community coverage",
+        "The Westphalia Brief, a free local newsletter",
         "Editorial standards, attribution, and corrections procedures"
       ],
-      "disclosure": "The Gazette’s news coverage is not controlled by the commercial, professional, civic, or personal interests of its publisher or affiliated ventures. Corporate ownership does not determine editorial direction."
+      "disclosure": "The Gazette’s news coverage is not controlled by the commercial, professional, civic, or personal interests of its publisher or affiliated ventures. Corporate ownership does not determine editorial direction.",
+      "action": {
+        "label": "Subscribe to The Westphalia Brief",
+        "url": "https://westphaliagazette.com/subscribe"
+      }
     },
     {
       "slug": "covenant",
@@ -62,14 +67,18 @@
       "url": "https://covenanthq.app",
       "logo": "/gu-image-3.jpg",
       "color": "#008bba",
-      "description": "Software that brings resident communication, board work, and association administration into one accessible platform.",
-      "detail": "Covenant is available to prospective communities and clients. Its tools support the everyday work of homeowners associations, from organizing documents and service requests to managing board and resident workflows. Features vary by plan; consult the product website for current availability.",
+      "description": "Standalone software for HOA and condo boards to manage dues, records, resident communications, and service requests.",
+      "detail": "Covenant gives HOA and condo boards one place to manage association operations. Self-managed associations can license the software directly. Through the founding-community program, participating boards get hands-on setup, direct access to the founder, and a chance to shape the product. Visit Covenant for current terms and availability.",
       "offerings": [
         "Resident and board dashboards, announcements, and documents",
-        "Financial tools and service requests",
+        "Online dues payments and maintenance requests",
         "Online voting, violation tracking, and architectural review workflows"
       ],
-      "disclosure": "Covenant is a software product of GovernUp Solutions, LLC. Product availability does not imply an established customer base or a management relationship with any association."
+      "disclosure": "Covenant is a software product of GovernUp Solutions, LLC. Product availability does not imply an established customer base or a management relationship with any association.",
+      "action": {
+        "label": "Book a demo",
+        "url": "https://covenanthq.app/#contact"
+      }
     },
     {
       "slug": "cmp",
@@ -78,14 +87,18 @@
       "url": "https://cmpcommunities.com",
       "logo": "/gu-image-4.jpg",
       "color": "#245c93",
-      "description": "Governance-focused community association management and advisory services rooted in local understanding.",
-      "detail": "Covenant Management Partners (CMP) is available to prospective associations. Its current signature offering, the Governance Health Check, helps boards understand their records, processes, and operational priorities. The venture grew from firsthand board experience and an interest in representation and community understanding within association management.",
+      "description": "Governance Health Checks for community association boards in Prince George’s County, Maryland.",
+      "detail": "Covenant Management Partners helps association boards assess their records, meetings, communications, and day-to-day operations. Its Governance Health Check gives boards written findings, a readiness scorecard, and a 90-day action roadmap.",
       "offerings": [
         "Governance Health Check and readiness assessment",
         "Written findings, board presentation, and action roadmap",
         "Community association management inquiries"
       ],
-      "disclosure": "CMP is a trade name of GovernUp Solutions, LLC. Its advisory services are not legal or accounting advice. The founder’s board service does not establish a CMP management contract with that association."
+      "disclosure": "CMP is a trade name of GovernUp Solutions, LLC. Its advisory services are not legal or accounting advice. The founder’s board service does not establish a CMP management contract with that association.",
+      "action": {
+        "label": "Explore the Governance Health Check",
+        "url": "https://cmpcommunities.com/#services"
+      }
     },
     {
       "slug": "votepg",
@@ -95,13 +108,17 @@
       "logo": "/assets/votepg.png",
       "color": "#713735",
       "description": "Independent, nonpartisan tools that make local election information easier to find and understand.",
-      "detail": "VotePG helps Prince George’s County residents locate district-specific election and candidate information. Created in response to the difficulty of finding local election resources in one place, the platform was publicly available during the 2026 primary period and is intended to support relevant election cycles.",
+      "detail": "VotePG helps Prince George’s County residents find their districts, learn about candidates and ballot questions, and follow official returns. Its 2026 general election guide covers county, state, and federal contests on local ballots.",
       "offerings": [
         "Address-based district and ballot discovery",
         "Candidate and race information",
         "Links and resources to support informed voting"
       ],
-      "disclosure": "VotePG is an independent civic-information initiative under GovernUp ownership. It does not endorse candidates, political parties, or ballot positions and is not an official election authority. Verify voting requirements with official election sources."
+      "disclosure": "VotePG is an independent civic-information initiative under GovernUp ownership. It does not endorse candidates, political parties, or ballot positions and is not an official election authority. Verify voting requirements with official election sources.",
+      "action": {
+        "label": "View 2026 election results",
+        "url": "https://votepg.org/results"
+      }
     }
   ],
   "description": "GovernUp Solutions develops and operates ventures in local journalism, community association software, professional services, and civic information."
