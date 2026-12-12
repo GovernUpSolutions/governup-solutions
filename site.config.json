@@ -47,7 +47,7 @@
       "logo": "/assets/gazette.webp",
       "color": "#284634",
       "description": "Independent local journalism serving Westphalia in the Upper Marlboro area of Prince George’s County, Maryland.",
-      "detail": "Founded September 11, 2026, The Westphalia Gazette covers development, traffic and transportation, local news, business, and community life. It is GovernUp’s current flagship growth priority, with a distinct identity and a commitment to sustained local reporting.",
+      "detail": "Founded September 11, 2026, The Westphalia Gazette covers development, traffic and transportation, local news, business, and community life. It is an independent news publication, with a distinct identity and a commitment to sustained local reporting.",
       "offerings": [
         "Development and transportation reporting",
         "Local business and community coverage",
@@ -68,7 +68,7 @@
       "logo": "/gu-image-3.jpg",
       "color": "#008bba",
       "description": "Standalone software for HOA and condo boards to manage dues, records, resident communications, and service requests.",
-      "detail": "Covenant gives HOA and condo boards one place to manage association operations. Self-managed associations can license the software directly. Through the founding-community program, participating boards get hands-on setup, direct access to the founder, and a chance to shape the product. Visit Covenant for current terms and availability.",
+      "detail": "Covenant gives HOA and condo boards one place to manage association operations. It is open to any HOA or condo board, whether self-managed or professionally managed. Through the founding-community program, participating boards get hands-on setup, direct access to the founder, and a chance to shape the product. Visit Covenant for current terms and availability.",
       "offerings": [
         "Resident and board dashboards, announcements, and documents",
         "Online dues payments and maintenance requests",
@@ -87,12 +87,11 @@
       "url": "https://cmpcommunities.com",
       "logo": "/gu-image-4.jpg",
       "color": "#245c93",
-      "description": "Governance Health Checks for community association boards in Prince George’s County, Maryland.",
-      "detail": "Covenant Management Partners helps association boards assess their records, meetings, communications, and day-to-day operations. Its Governance Health Check gives boards written findings, a readiness scorecard, and a 90-day action roadmap.",
+      "description": "Community association advisory for HOA and community association boards. Paused — not currently accepting engagements.",
+      "detail": "Covenant Management Partners (CMP) is a community association advisory practice for HOA and community association boards in Prince George’s County, Maryland. CMP is paused and not currently accepting engagements.",
       "offerings": [
         "Governance Health Check and readiness assessment",
-        "Written findings, board presentation, and action roadmap",
-        "Community association management inquiries"
+        "Written findings, board presentation, and action roadmap"
       ],
       "disclosure": "CMP is a trade name of GovernUp Solutions, LLC. Its advisory services are not legal or accounting advice. The founder’s board service does not establish a CMP management contract with that association.",
       "action": {
@@ -121,5 +120,5 @@
       }
     }
   ],
-  "description": "GovernUp Solutions develops and operates ventures in local journalism, community association software, professional services, and civic information."
+  "description": "GovernUp Solutions, LLC is a Maryland company that builds and operates separate products and publications in local information and community governance."
 }
